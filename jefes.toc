@@ -1,0 +1,10 @@
+## Interface: 50200
+## Title: |cffd11641Jefes|r
+## Notes: Bosses tactics and info.
+## Author: popnoart
+## Version: 1.35
+
+libs\load_libs.xml
+locales\es_ES.lua
+locales\en_US.lua
+jefes.lua
